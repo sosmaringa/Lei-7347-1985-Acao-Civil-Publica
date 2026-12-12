@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lei nº 7.347, de 1985 — Áudio completo</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 640px; margin: 0 auto; padding: 32px 20px; background: #eff6ff; color: #333; }
+h1 { text-align: center; }
+p.intro { text-align: center; }
+.parte { background: #fff; border: 2px solid #2563eb; border-radius: 16px; padding: 20px; margin: 20px 0; }
+.parte h2 { margin: 0 0 8px 0; }
+.parte p { margin: 0 0 12px 0; color: #555; }
+audio { width: 100%; }
+.trecho { font-size: 14px; color: #2563eb; margin: 8px 0 0 0; }
+a.baixar { display: inline-block; margin-top: 12px; color: #2563eb; }
+</style>
+</head>
+<body>
+<h1>⚖️ Lei nº 7.347, de 1985</h1>
+<p class="intro">Lei da Ação Civil Pública em áudio — 13min no total, do art. 1º ao art. 23, em uma única parte.</p>
+
+<div class="parte">
+<h2>Parte única — 13min</h2>
+<p>Do Artigo um. ao Artigo vinte e três. (final), aproximadamente.</p>
+<audio controls preload="none" id="audio-1"></audio>
+<p class="trecho" id="trecho-1">Trecho 1 de 1 — aperte o play para ouvir.</p>
+<br><a class="baixar" href="lei-7347-parte-1-de-1.mp3" download>Baixar esta parte (MP3, ~3 MB)</a>
+</div>
+
+<p class="intro">Texto oficial: Lei nº 7.347, de 24 de julho de 1985 (disciplina a ação civil pública de responsabilidade por danos causados ao meio-ambiente, ao consumidor, a bens e direitos de valor artístico, estético, histórico, turístico e paisagístico e dá outras providências) — texto compilado. O trecho vetado da ementa é anunciado como "Vetado". Não há artigos revogados no texto compilado; notas editoriais do Planalto (redações dadas, inclusões e renumerações) não foram lidas.</p>
+
+<script>
+function montarParte(n, arquivos) {
+  var audio = document.getElementById('audio-' + n);
+  var rotulo = document.getElementById('trecho-' + n);
+  var i = 0;
+  audio.src = arquivos[0];
+  audio.addEventListener('ended', function () {
+    if (i + 1 < arquivos.length) {
+      i++;
+      audio.src = arquivos[i];
+      rotulo.textContent = 'Trecho ' + (i + 1) + ' de ' + arquivos.length + ' — continuando a parte ' + n + '.';
+      audio.play();
+    } else {
+      rotulo.textContent = 'Parte ' + n + ' terminada.';
+    }
+  });
+  audio.addEventListener('play', function () {
+    rotulo.textContent = 'Trecho ' + (i + 1) + ' de ' + arquivos.length + ' — tocando.';
+  });
+}
+montarParte(1, ['lei-7347-parte-1-de-1.mp3']);
+</script>
+</body>
+</html>
