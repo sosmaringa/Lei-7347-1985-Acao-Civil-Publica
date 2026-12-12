@@ -1,6 +1,7 @@
 # Lei nº 7.347, de 1985 — Áudio completo
 
 Áudio produzido em 12 de dezembro de 2026.
+
 Lei nº 7.347, de 24 de julho de 1985 (disciplina a ação civil pública de responsabilidade por danos causados ao meio-ambiente, ao consumidor, a bens e direitos de valor artístico, estético, histórico, turístico e paisagístico e dá outras providências) — texto compilado, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/Lei-7347-1985-Acao-Civil-Publica/
